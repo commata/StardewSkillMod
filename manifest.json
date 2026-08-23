@@ -1,9 +1,9 @@
 {
   "Name": "StardewSkillMod",
-  "Author": "YourName",
+  "Author": "commatack",
   "Version": "%ProjectVersion%",
   "Description": "A Stardew Valley SMAPI mod project for custom skill development.",
-  "UniqueID": "YourName.StardewSkillMod",
+  "UniqueID": "commatack.StardewSkillMod",
   "EntryDll": "StardewSkillMod.dll",
   "MinimumApiVersion": "4.0.0"
 }
