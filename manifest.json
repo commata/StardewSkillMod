@@ -1,0 +1,9 @@
+{
+  "Name": "StardewSkillMod",
+  "Author": "YourName",
+  "Version": "%ProjectVersion%",
+  "Description": "A Stardew Valley SMAPI mod project for custom skill development.",
+  "UniqueID": "YourName.StardewSkillMod",
+  "EntryDll": "StardewSkillMod.dll",
+  "MinimumApiVersion": "4.0.0"
+}
